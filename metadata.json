@@ -1,0 +1,6 @@
+{
+  "name": "FutureLab SecLab",
+  "description": "An elite terminal assistant and sandbox for ethical hacking, network auditing, and data science.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
